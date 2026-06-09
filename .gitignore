@@ -1,0 +1,89 @@
+# Allowlisting gitignore template for GO projects prevents us
+# from adding various unwanted local files, such as generated
+# files, developer configurations or IDE-specific files etc.
+#
+# Recommended: Go.AllowList.gitignore
+
+# Ignore everything
+*
+
+# But these files...
+!.gitignore
+
+!*.go
+!go.sum
+!go.mod
+
+!README.md
+!LICENSE
+
+!Makefile
+
+# Add docker files
+!cli.Dockerfile
+!Dockerfile
+!bin/entrypoint.sh
+!bin/entrypoint-cli.sh
+!*.sh
+!*.md
+
+# Add proto
+!proto/**/*.proto
+
+# Add lua scripts
+!lua
+!lua/*.lua
+
+# Misc
+!.env.sample
+!*.sql
+!apigw_configs/*.yaml
+
+# buf
+!buf.yaml
+!access.sample.yaml
+
+# templates
+!*.tmpl
+!*.html
+!*.txt
+
+# fonts
+!*.ttf
+
+# add anything under .test folders
+!*/.test
+
+# javascript
+!packages/**/*.js
+!*.mjs
+!*.jsx
+!package-lock.json
+!package.json
+
+# configuration from runtime-devel
+!template.yml
+!docker-compose.yml
+!mongod.conf
+#!keyfile
+
+# styles
+!*.css
+
+# other assets
+!*.svg
+!*.png
+
+# configuration
+!*.conf
+
+# json
+!*.json
+
+!*.po
+!*.pot
+
+# ...even if they are in subdirectories
+!*/
+node_modules
+/packages/dashboard/.dist
